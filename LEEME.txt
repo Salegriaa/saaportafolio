@@ -1,0 +1,50 @@
+SEBASTIÁN ALEGRÍA — SITIO WEB
+=============================
+
+QUÉ HAY AQUÍ
+  index.html   la web completa
+  assets/      todas las imágenes y videos
+  LEEME.txt    esto
+
+Para verla en tu computador: haz doble clic en index.html.
+
+
+PUBLICARLA EN INTERNET (gratis, 5 minutos)
+------------------------------------------
+1. Entra a https://app.netlify.com y crea una cuenta.
+2. Arrastra ESTA CARPETA COMPLETA (no el zip) a la zona
+   que dice "Drag and drop your site output folder here".
+3. Listo. Te entrega una dirección tipo
+   nombre-raro-123.netlify.app
+
+CON TU PROPIO DOMINIO (.cl)
+---------------------------
+1. Compra el dominio en https://nic.cl
+   (sebastianalegria.cl cuesta cerca de $9.000 al año)
+2. En Netlify: Domain settings > Add custom domain
+3. Netlify te da dos o cuatro direcciones de servidores DNS.
+   Cópialas en nic.cl, en la sección de servidores DNS
+   de tu dominio.
+4. Espera entre 1 y 24 horas. El certificado de seguridad
+   (https) se activa solo.
+
+
+PARA ACTUALIZARLA DESPUÉS
+-------------------------
+Vuelve a arrastrar la carpeta nueva a Netlify, encima del
+sitio que ya existe. Reemplaza todo y mantiene el dominio.
+
+
+DOS COSAS QUE DEBES SABER
+-------------------------
+1. LOS VIDEOS están alojados en Vimeo, no en esta carpeta.
+   Si borras o haces privados esos videos en tu cuenta de
+   Vimeo, dejan de verse en la web.
+
+2. EL ESTUDIO ABIERTO (la sección donde la gente hace
+   collages) funciona completo: se puede dibujar, recortar,
+   subir imágenes y descargar el resultado en PNG.
+   Lo único que NO funciona fuera de Claude es la galería
+   de obras publicadas, porque necesita una base de datos.
+   Para activarla hay que conectar Supabase (es gratis).
+   Pídemelo cuando quieras y lo dejamos andando.
